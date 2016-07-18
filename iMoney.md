@@ -1,12 +1,5 @@
 `iMoney.js`是一个移动端基础脚本框架。
 
-```html
-//开发版(41kb）
-<script src="http://imoney.w3cmm.com/1.1.0/imoney.js"></script>
-//压缩版(gzip压缩8.9kb)
-<script src="http://imoney.w3cmm.com/1.1.0/imoney.min.js"></script>
-```
-
 ##快速上手
 
 ```html
