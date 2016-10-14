@@ -6,10 +6,6 @@
 <div id="result"></div>
 ```
 
-```html
-<div id="result"></div>
-```
-
 ```js
 require("imoney");
 
