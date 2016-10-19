@@ -1,4 +1,4 @@
-`iMoney.js`是一个移动端基础脚本框架。
+`iMoney.js` is a minimalist JavaScript library for modern browsers with a largely jQuery-compatible API.
 
 ##快速上手
 
