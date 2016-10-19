@@ -1,10 +1,8 @@
 ```js
-$.require(["1.1.0/cookie"],function(){
-    //添加cookie
-    $.cookie("name","iMoney");
-    console.log($.cookie());
-    //移除cookie
-    $.removeCookie("name");
-    console.log($.cookie());
-});
+//添加cookie
+$.cookie("name","iMoney");
+console.log($.cookie());
+//移除cookie
+$.removeCookie("name");
+console.log($.cookie());
 ```
