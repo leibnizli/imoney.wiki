@@ -1,47 +1,40 @@
-##get请求
+##get
 ```js
-$.require(["1.1.0/ajax"], function() {
-    $.ajax({
-        url: "jsonp.php",
-        type: "get",
-        data: {
-            name: "iMoney"
-        },
-        success: function(data) {
-            console.log(data)
-        }
-    })
+$.ajax({
+    url: "jsonp.php",
+    type: "get",
+    data: {
+        name: "iMoney"
+    },
+    success: function(data) {
+        console.log(data)
+    }
 });
 ```
-##post请求
+##post
 ```js
-$.require(["1.1.0/ajax"], function() {
-    $.ajax({
-        url: "jsonp.php",
-        type: "post",
-        data: {
-            name: "iMoney"
-        },
-        success: function(data) {
-            console.log(data)
-        }
-    })
-});
-```
-##jsonp请求
+$.ajax({
+    url: "jsonp.php",
+    type: "post",
+    data: {
+        name: "iMoney"
+    },
+    success: function(data) {
+        console.log(data)
+    }
+});```
+##jsonp
 
 ```js
-$.require(["1.1.0/ajax"], function() {
-    $.ajax({
-        dataType: "jsonp",
-        url: "jsonp.php",
-        type: "get",
-        data: {
-            name: "iMoney"
-        },
-        success: function(data) {
-            console.log(data)
-        }
-    })
+$.ajax({
+    dataType: "jsonp",
+    url: "jsonp.php",
+    type: "get",
+    data: {
+        name: "iMoney"
+    },
+    success: function(data) {
+        console.log(data)
+    }
 });
 ```
