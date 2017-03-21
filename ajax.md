@@ -1,4 +1,4 @@
-##get
+## get
 ```js
 $.ajax({
     url: "jsonp.php",
@@ -11,7 +11,7 @@ $.ajax({
     }
 });
 ```
-##post
+## post
 ```js
 $.ajax({
     url: "jsonp.php",
@@ -24,7 +24,7 @@ $.ajax({
     }
 });
 ```
-##jsonp
+## jsonp
 
 ```js
 $.ajax({
