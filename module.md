@@ -1,4 +1,7 @@
-#####配置
+```
+import 'imoney/src/module';
+```
+##### 配置
 
 `$.config(object)`,object有3个可选参数如下：
 
@@ -44,7 +47,7 @@
         baseUrl:'module/'
     })
 
-#####定义模块
+##### 定义模块
 
 例如：新建`module.js`，`module.js`依赖`run.js`，则
 
@@ -56,7 +59,7 @@
         }
     });
 
-#####使用模块
+##### 使用模块
 
 例如：依赖module.js，
 
