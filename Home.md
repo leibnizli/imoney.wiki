@@ -7,8 +7,7 @@
 ```
 
 ```js
-require("imoney");
-
+var $ = require("imoney");
 var $result = $("#result");
 $result.attr({
     title:"This is a title"
