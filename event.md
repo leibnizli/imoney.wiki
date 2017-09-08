@@ -20,3 +20,10 @@ $result.on("touchend", function() {
     console.log("--touchend");
 });
 ```
+
+## delegate
+```js
+$(document.body).delegate('click', '.btn', function (e) {
+    console.log(e.delegateTarget);
+}, false);
+```
