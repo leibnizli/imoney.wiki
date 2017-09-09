@@ -23,7 +23,10 @@ $result.on("touchend", function() {
 
 ## delegate
 ```js
-$(document.body).delegate('click', '.btn', function (e) {
+var hanlde = $(document.body).delegate('click', '.test', function (e) {
+    console.log(e.currentTarget);
     console.log(e.delegateTarget);
+    hanlde.destroy();
 }, false);
+console.log(hanlde);
 ```
