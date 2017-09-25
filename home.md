@@ -15,7 +15,7 @@ $result.attr({
 $result.html("<p>Hello World</p>") ;
 ```
 
-## 基础方法
+## API
 
 ```js
 //选择id为main的元素
