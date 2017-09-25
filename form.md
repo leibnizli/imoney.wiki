@@ -5,7 +5,9 @@
 ```
 
 ```js
-//序列化表单数据
+import $ from "imoney";
+import 'imoney/src/form';
+//serialize
 var data = $("#login").serialize();
 console.log(data);
 ```
