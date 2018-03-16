@@ -1,4 +1,4 @@
-```
+```js
 import 'imoney/src/module';
 ```
 ##### 配置
@@ -38,31 +38,35 @@ import 'imoney/src/module';
     </tbody>
 </table>
 
-    urlArgs: "bust=" +  (new Date()).getTime()
-
+```js
+urlArgs: "bust=" +  (new Date()).getTime()
+```
 例如：
 
-    $.config({
-        //基础路径
-        baseUrl:'module/'
-    })
+```js
+$.config({
+    //基础路径
+    baseUrl:'module/'
+})
+```
 
 ##### 定义模块
 
 例如：新建`module.js`，`module.js`依赖`run.js`，则
-
-    $.define(["run"],function(run) {
-        console.log("module");
-        return {
-            color: "red",
-            size: "unisize"
-        }
-    });
-
+```js
+$.define(["run"],function(run) {
+    console.log("module");
+    return {
+        color: "red",
+        size: "unisize"
+    }
+});
+```
 ##### 使用模块
 
 例如：依赖module.js，
-
-    $.require(["module"],function(module){
-        console.log(module.color+'----'+module.size)
-    })
+```js
+$.require(["module"],function(module){
+    console.log(module.color+'----'+module.size)
+})
+```
